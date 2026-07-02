@@ -1,0 +1,3142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KB - TK Mary Anthony | Educate Future Generation With Positive Attitude</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1E2A4A;
+    --navy-soft:#2E3F66;
+    --gold:#C9A961;
+    --gold-deep:#AD8A47;
+    --cream:#FAF6ED;
+    --ivory:#FFFFFF;
+    --sage:#7E9182;
+    --ink:#232B3D;
+    --muted:#5B6478;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Nunito',sans-serif;color:var(--ink);background:var(--cream);}
+  img{max-width:100%;display:block;}
+  a{text-decoration:none;color:inherit;}
+  ul{list-style:none;}
+  button{font-family:inherit;cursor:pointer;border:none;background:none;}
+  :focus-visible{outline:3px solid var(--navy);outline-offset:3px;}
+  @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important;}}
+
+  /* ---------- Header ---------- */
+  .top-bar{
+    background:linear-gradient(135deg,var(--gold) 0%,#DCC182 100%);
+    padding:18px clamp(20px,5vw,64px);
+    display:flex;align-items:center;gap:18px;
+  }
+  .logo-badge{width:58px;height:58px;flex-shrink:0;}
+  .brand-text h1{
+    font-family:'Fraunces',serif;font-weight:700;
+    font-size:clamp(18px,2.3vw,26px);color:var(--navy);letter-spacing:.3px;
+  }
+  .brand-text p{
+    font-size:13px;color:var(--navy);opacity:.78;font-style:italic;margin-top:2px;
+  }
+
+  /* ---------- Nav ---------- */
+  .main-nav{background:var(--navy);position:sticky;top:0;z-index:50;}
+  .nav-inner{
+    display:flex;align-items:center;justify-content:flex-end;
+    padding:0 clamp(20px,5vw,64px);
+  }
+  .nav-toggle{display:none;color:#fff;padding:16px 0;font-size:22px;}
+  .main-nav ul{
+    display:flex;gap:clamp(14px,2vw,34px);flex-wrap:wrap;
+  }
+  .main-nav a{
+    display:inline-block;padding:18px 2px;font-size:13px;font-weight:700;
+    letter-spacing:1.2px;color:#EDE3C8;text-transform:uppercase;
+    border-bottom:3px solid transparent;transition:border-color .25s,color .25s;
+  }
+  .main-nav a:hover,.main-nav a.active{border-color:var(--gold);color:#fff;}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;min-height:420px;
+    background:linear-gradient(180deg,#FDF3DD 0%,#F7E4B8 55%,#EFD49C 100%);
+    display:flex;align-items:flex-end;justify-content:center;
+    padding-bottom:64px;
+  }
+  .hero .sun{
+    position:absolute;top:13%;left:50%;transform:translateX(-50%);
+    width:130px;height:130px;border-radius:50%;
+    background:radial-gradient(circle,#FFEEC0 0%,var(--gold) 72%);
+    box-shadow:0 0 70px 22px rgba(201,169,97,.35);
+  }
+  .hero .hill{position:absolute;bottom:-6%;left:50%;width:160%;
+    transform:translateX(-50%);border-radius:50% 50% 0 0/100% 100% 0 0;
+  }
+  .hero .hill.back{height:46%;background:var(--sage);opacity:.5;}
+  .hero .hill.front{height:30%;background:var(--sage);opacity:.85;width:135%;}
+  .hero-content{position:relative;z-index:5;text-align:center;}
+  .button-group{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:15px;
+}
+
+.login-btn,
+.register-btn{
+    display:inline-block;
+    width:200px;
+    text-align:center;
+    font-weight:800;
+    font-size:16px;
+    padding:14px 0;
+    border-radius:8px;
+    letter-spacing:.4px;
+    transition:.25s;
+    box-shadow:0 10px 24px rgba(30,42,74,.25);
+}
+
+.login-btn{
+    background:var(--gold);
+    color:var(--navy);
+}
+
+.login-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 14px 28px rgba(30,42,74,.32);
+}
+
+.register-btn{
+    background:var(--navy);
+    color:white;
+}
+
+.register-btn:hover{
+    background:var(--navy-soft);
+    transform:translateY(-2px);
+}
+  .login-btn{
+    background:var(--gold);color:var(--navy);font-weight:800;font-size:16px;
+    padding:14px 54px;border-radius:8px;letter-spacing:.4px;
+    box-shadow:0 10px 24px rgba(30,42,74,.25);transition:transform .2s,box-shadow .2s;
+  }
+  .login-btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(30,42,74,.32);}
+
+  /* ---------- News ---------- */
+  .news-section{padding:72px clamp(20px,5vw,64px) 90px;max-width:1180px;margin:0 auto;}
+  .news-section .eyebrow{
+    font-size:13px;letter-spacing:2px;text-transform:uppercase;
+    color:var(--navy);opacity:.6;font-weight:700;
+  }
+  .news-section h2{
+    font-family:'Fraunces',serif;font-weight:700;
+    font-size:clamp(28px,4vw,42px);color:var(--navy);margin-top:6px;
+  }
+  .news-tabs{
+    display:flex;align-items:center;justify-content:space-between;
+    margin:36px 0 32px;border-bottom:1px solid #E5DAC0;padding-bottom:14px;
+  }
+  .news-tabs .tab{font-weight:700;color:var(--navy);padding-bottom:12px;border-bottom:3px solid var(--gold);}
+  .search-toggle{
+    width:38px;height:38px;border-radius:50%;background:var(--ivory);
+    border:1px solid #E5DAC0;display:flex;align-items:center;justify-content:center;
+  }
+  .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+  .news-card{
+    background:var(--ivory);border-radius:14px;overflow:hidden;
+    box-shadow:0 8px 24px rgba(30,42,74,.07);transition:transform .25s,box-shadow .25s;
+  }
+  .news-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(30,42,74,.13);}
+  .news-card .thumb{height:148px;background:linear-gradient(135deg,var(--sage),var(--gold));}
+  .news-card .body{padding:20px 22px 24px;}
+  .news-card .tag{
+    display:inline-block;font-size:11px;font-weight:700;letter-spacing:.6px;
+    text-transform:uppercase;color:#fff;background:var(--navy);
+    padding:4px 10px;border-radius:5px;
+  }
+  .news-card .date{font-size:12px;color:var(--muted);margin-left:8px;}
+  .news-card h3{font-family:'Fraunces',serif;font-size:18px;margin:12px 0 10px;color:var(--navy);line-height:1.4;}
+  .news-card p{font-size:14px;color:var(--muted);line-height:1.6;margin-bottom:14px;}
+  .news-card .read-more{font-size:13px;font-weight:700;color:var(--navy);border-bottom:2px solid var(--gold);padding-bottom:2px;}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--navy);color:#CBD3E1;padding:48px clamp(20px,5vw,64px) 28px;}
+  .foot-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px;max-width:1180px;margin:0 auto;}
+  footer h4{font-family:'Fraunces',serif;color:#fff;margin-bottom:14px;font-size:16px;}
+  footer p,footer a{font-size:14px;color:#AEB7CA;line-height:1.8;}
+  footer a:hover{color:var(--gold);}
+  .copyright{
+    text-align:center;margin-top:36px;padding-top:22px;
+    border-top:1px solid rgba(255,255,255,.08);font-size:13px;color:#8B94A8;
+    max-width:1180px;margin-left:auto;margin-right:auto;
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:900px){
+    .news-grid{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width:680px){
+    .top-bar{flex-direction:column;text-align:center;gap:10px;}
+    .nav-toggle{display:block;}
+    .nav-inner{justify-content:space-between;}
+    .main-nav ul{
+      display:none;flex-direction:column;width:100%;gap:0;
+      position:absolute;top:100%;left:0;background:var(--navy);
+    }
+    .main-nav ul.open{display:flex;}
+    .main-nav a{width:100%;padding:14px clamp(20px,5vw,64px);border-bottom:1px solid rgba(255,255,255,.08);}
+    .news-grid{grid-template-columns:1fr;}
+    .hero{min-height:340px;}
+  }
+  /* =====================================================
+                HERO BARU
+===================================================== */
+
+.hero{
+    position:relative;
+    overflow:hidden;
+    min-height:760px;
+    background:linear-gradient(180deg,#FFF8ED 0%,#F5E8C9 100%);
+    display:flex;
+    align-items:center;
+}
+
+.hero-container{
+    width:1200px;
+    max-width:90%;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+
+.hero-left{
+    animation:fadeLeft .9s ease;
+}
+
+.subtitle{
+    display:inline-block;
+    background:#F1E4C3;
+    color:var(--gold-deep);
+
+    padding:8px 18px;
+
+    border-radius:40px;
+
+    font-size:15px;
+
+    font-weight:700;
+
+    margin-bottom:25px;
+}
+
+.hero-left h1{
+
+    font-family:'Fraunces',serif;
+
+    font-size:64px;
+
+    line-height:1.1;
+
+    color:var(--navy);
+
+    margin-bottom:30px;
+
+}
+
+.hero-left p{
+
+    font-size:18px;
+
+    line-height:1.9;
+
+    color:var(--muted);
+
+    margin-bottom:35px;
+
+}
+
+.hero-button{
+
+display:flex;
+
+gap:18px;
+
+flex-wrap:wrap;
+
+}
+
+.btn-primary{
+
+background:var(--gold);
+
+color:var(--navy);
+
+padding:16px 34px;
+
+border-radius:40px;
+
+font-weight:800;
+
+transition:.35s;
+
+}
+
+.btn-primary:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 18px 35px rgba(0,0,0,.15);
+
+}
+
+.btn-secondary{
+
+background:var(--navy);
+
+color:#fff;
+
+padding:16px 34px;
+
+border-radius:40px;
+
+font-weight:800;
+
+transition:.35s;
+
+}
+
+.btn-secondary:hover{
+
+background:var(--navy-soft);
+
+transform:translateY(-4px);
+
+}
+
+.hero-right{
+
+display:flex;
+
+justify-content:center;
+
+}
+
+.hero-image{
+
+width:470px;
+
+height:520px;
+
+background:#fff;
+
+padding:18px;
+
+border-radius:28px;
+
+box-shadow:0 25px 60px rgba(0,0,0,.10);
+
+border:3px solid rgba(201,169,97,.35);
+
+}
+
+.image-placeholder{
+
+width:100%;
+
+height:100%;
+
+border-radius:18px;
+
+border:2px dashed var(--gold);
+
+background:#F8F8F8;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+gap:18px;
+
+font-weight:700;
+
+color:#999;
+
+}
+
+/* =====================================================
+                    CLOUD
+===================================================== */
+
+.cloud{
+
+position:absolute;
+
+background:white;
+
+border-radius:100px;
+
+opacity:.85;
+
+}
+
+.cloud::before{
+
+content:"";
+
+position:absolute;
+
+background:white;
+
+border-radius:100px;
+
+}
+
+.cloud::after{
+
+content:"";
+
+position:absolute;
+
+background:white;
+
+border-radius:100px;
+
+}
+
+.cloud1{
+
+width:130px;
+
+height:45px;
+
+top:90px;
+
+left:7%;
+
+animation:floatCloud 26s linear infinite;
+
+}
+
+.cloud1::before{
+
+width:50px;
+
+height:50px;
+
+left:18px;
+
+top:-25px;
+
+}
+
+.cloud1::after{
+
+width:60px;
+
+height:60px;
+
+right:15px;
+
+top:-30px;
+
+}
+
+.cloud2{
+
+width:150px;
+
+height:50px;
+
+top:180px;
+
+right:8%;
+
+animation:floatCloud 35s linear infinite;
+
+}
+
+.cloud2::before{
+
+width:55px;
+
+height:55px;
+
+left:22px;
+
+top:-25px;
+
+}
+
+.cloud2::after{
+
+width:65px;
+
+height:65px;
+
+right:20px;
+
+top:-35px;
+
+}
+
+.cloud3{
+
+width:100px;
+
+height:38px;
+
+bottom:120px;
+
+left:18%;
+
+animation:floatCloud 30s linear infinite;
+
+}
+
+.cloud3::before{
+
+width:45px;
+
+height:45px;
+
+left:10px;
+
+top:-20px;
+
+}
+
+.cloud3::after{
+
+width:52px;
+
+height:52px;
+
+right:12px;
+
+top:-24px;
+
+}
+
+/* =====================================================
+                WELCOME
+===================================================== */
+
+.welcome{
+
+padding:110px 8%;
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:70px;
+
+align-items:center;
+
+background:white;
+
+}
+
+.welcome-image{
+
+display:flex;
+
+justify-content:center;
+
+}
+
+.welcome-image .image-placeholder{
+
+height:430px;
+
+max-width:470px;
+
+}
+
+.welcome-text span{
+
+color:var(--gold);
+
+font-weight:800;
+
+letter-spacing:2px;
+
+}
+
+.welcome-text h2{
+
+font-family:'Fraunces',serif;
+
+font-size:48px;
+
+margin:20px 0;
+
+color:var(--navy);
+
+}
+
+.welcome-text p{
+
+font-size:17px;
+
+line-height:2;
+
+color:var(--muted);
+
+margin-bottom:30px;
+
+}
+
+.learn-more{
+
+display:inline-block;
+
+color:var(--gold-deep);
+
+font-weight:800;
+
+}
+
+/* =====================================================
+                OUR SCHOOL
+===================================================== */
+
+.our-school{
+
+padding:120px 8%;
+
+background:var(--cream);
+
+}
+
+.section-title{
+
+max-width:760px;
+
+margin:auto;
+
+text-align:center;
+
+margin-bottom:70px;
+
+}
+
+.section-title span{
+
+color:var(--gold);
+
+letter-spacing:2px;
+
+font-weight:800;
+
+}
+
+.section-title h2{
+
+font-family:'Fraunces',serif;
+
+font-size:48px;
+
+color:var(--navy);
+
+margin:20px 0;
+
+}
+
+.section-title p{
+
+font-size:17px;
+
+line-height:1.9;
+
+color:var(--muted);
+
+}
+
+.school-grid{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:30px;
+
+}
+
+.school-card{
+
+background:white;
+
+padding:45px;
+
+border-radius:25px;
+
+box-shadow:0 20px 45px rgba(0,0,0,.08);
+
+transition:.4s;
+
+text-align:center;
+
+}
+
+.school-card:hover{
+
+transform:translateY(-12px);
+
+}
+
+.icon{
+
+width:85px;
+
+height:85px;
+
+margin:auto;
+
+border-radius:50%;
+
+background:#F6ECD5;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:34px;
+
+margin-bottom:25px;
+
+}
+
+.school-card h3{
+
+font-family:'Fraunces',serif;
+
+font-size:28px;
+
+color:var(--navy);
+
+margin-bottom:18px;
+
+}
+
+.school-card p{
+
+font-size:16px;
+
+line-height:1.8;
+
+color:var(--muted);
+
+}
+
+/* =====================================================
+                ANIMATION
+===================================================== */
+
+@keyframes fadeLeft{
+
+from{
+
+opacity:0;
+
+transform:translateX(-40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+@keyframes floatCloud{
+
+0%{
+
+transform:translateX(0);
+
+}
+
+50%{
+
+transform:translateX(35px);
+
+}
+
+100%{
+
+transform:translateX(0);
+
+}
+
+}
+
+/* =====================================================
+                RESPONSIVE
+===================================================== */
+
+@media(max-width:980px){
+
+.hero-container,
+.welcome{
+
+grid-template-columns:1fr;
+
+text-align:center;
+
+}
+
+.hero-left h1{
+
+font-size:46px;
+
+}
+
+.hero-button{
+
+justify-content:center;
+
+}
+
+.hero-image{
+
+width:100%;
+
+height:430px;
+
+}
+
+.school-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/*======================================================
+                WHY CHOOSE US
+======================================================*/
+
+.why-us{
+    padding:110px 8%;
+    background:#fff;
+}
+
+.why-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    margin-top:60px;
+}
+
+.why-card{
+    background:#fff;
+    padding:40px 30px;
+    border-radius:24px;
+    text-align:center;
+    transition:.35s;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+    border:1px solid rgba(201,169,97,.15);
+}
+
+.why-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 25px 55px rgba(0,0,0,.12);
+}
+
+.why-icon{
+    width:85px;
+    height:85px;
+    margin:auto;
+    border-radius:50%;
+    background:linear-gradient(135deg,#F7ECD2,#F4DFC0);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:38px;
+    margin-bottom:22px;
+}
+
+.why-card h3{
+    font-family:'Fraunces',serif;
+    color:var(--navy);
+    font-size:24px;
+    margin-bottom:15px;
+}
+
+.why-card p{
+    color:var(--muted);
+    line-height:1.8;
+}
+
+/*======================================================
+                    PROGRAM
+======================================================*/
+
+.programs{
+    padding:120px 8%;
+    background:var(--cream);
+}
+
+.program-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:35px;
+    margin-top:60px;
+}
+
+.program-card{
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.program-card:hover{
+    transform:translateY(-10px);
+}
+
+.program-image{
+    height:230px;
+}
+
+.program-image .image-placeholder{
+    height:100%;
+    border-radius:0;
+    border:none;
+}
+
+.program-content{
+    padding:30px;
+}
+
+.program-content h3{
+    font-family:'Fraunces',serif;
+    color:var(--navy);
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.program-content p{
+    color:var(--muted);
+    line-height:1.8;
+}
+
+/*======================================================
+                FACILITIES
+======================================================*/
+
+.facilities{
+
+    padding:120px 8%;
+
+    background:white;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:70px;
+
+    align-items:center;
+
+}
+
+.facility-left{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.facility-left .image-placeholder{
+
+    width:100%;
+
+    max-width:520px;
+
+    height:460px;
+
+}
+
+.facility-right span{
+
+    color:var(--gold);
+
+    letter-spacing:2px;
+
+    font-weight:800;
+
+}
+
+.facility-right h2{
+
+    font-family:'Fraunces',serif;
+
+    font-size:48px;
+
+    color:var(--navy);
+
+    margin:18px 0 28px;
+
+    line-height:1.2;
+
+}
+
+.facility-right p{
+
+    color:var(--muted);
+
+    line-height:2;
+
+    margin-bottom:30px;
+
+}
+
+.facility-right ul{
+
+    list-style:none;
+
+    margin-bottom:40px;
+
+}
+
+.facility-right li{
+
+    padding:14px 0;
+
+    border-bottom:1px solid #ECE6D8;
+
+    color:var(--ink);
+
+    font-weight:700;
+
+}
+
+/*======================================================
+            HOVER IMAGE
+======================================================*/
+
+.program-image,
+.hero-image,
+.welcome-image,
+.facility-left{
+
+    overflow:hidden;
+
+}
+
+.program-image .image-placeholder,
+.hero-image,
+.welcome-image .image-placeholder,
+.facility-left .image-placeholder{
+
+    transition:.5s;
+
+}
+
+.program-card:hover .image-placeholder{
+
+    transform:scale(1.05);
+
+}
+
+.hero-image:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.facility-left:hover .image-placeholder{
+
+    transform:scale(1.03);
+
+}
+
+/*======================================================
+            SECTION TITLE
+======================================================*/
+
+.section-title{
+
+    max-width:760px;
+
+    margin:auto;
+
+    text-align:center;
+
+}
+
+.section-title h2{
+
+    line-height:1.2;
+
+}
+
+/*======================================================
+            RESPONSIVE
+======================================================*/
+
+@media(max-width:1100px){
+
+.program-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.why-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.program-grid,
+
+.why-grid,
+
+.facilities{
+
+grid-template-columns:1fr;
+
+}
+
+.facilities{
+
+text-align:center;
+
+}
+
+.facility-right ul{
+
+text-align:left;
+
+}
+
+.facility-right h2{
+
+font-size:36px;
+
+}
+
+.program-content h3{
+
+font-size:24px;
+
+}
+
+}
+/*==========================
+    SCROLL ANIMATION
+===========================*/
+
+.school-card,
+.why-card,
+.program-card,
+.gallery-item,
+.stat-card,
+.testimonial-card,
+.facility-left,
+.facility-right,
+.welcome-image,
+.welcome-text{
+
+opacity:0;
+
+transform:translateY(60px);
+
+transition:1s;
+
+}
+
+.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+/*==========================
+        RIPPLE
+===========================*/
+
+.btn-primary{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.ripple{
+
+position:absolute;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.5);
+
+transform:scale(0);
+
+animation:ripple .6s linear;
+
+pointer-events:none;
+
+}
+
+@keyframes ripple{
+
+to{
+
+transform:scale(4);
+
+opacity:0;
+
+}
+
+}
+/*=====================================
+            TEACHERS
+======================================*/
+
+.teachers{
+
+padding:120px 8%;
+
+background:#fff;
+
+}
+
+.teacher-grid{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:35px;
+
+margin-top:60px;
+
+}
+
+.teacher-card{
+
+background:white;
+
+border-radius:25px;
+
+padding:35px;
+
+text-align:center;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+transition:.35s;
+
+}
+
+.teacher-card:hover{
+
+transform:translateY(-12px);
+
+}
+
+.teacher-image{
+
+margin-bottom:25px;
+
+}
+
+.teacher-image .image-placeholder{
+
+height:260px;
+
+}
+
+.teacher-card h3{
+
+font-family:'Fraunces',serif;
+
+color:var(--navy);
+
+margin-bottom:10px;
+
+}
+
+.teacher-card p{
+
+color:var(--gold);
+
+font-weight:700;
+
+}
+
+/*=====================================
+        BACK TO TOP
+======================================*/
+
+.back-top{
+
+position:fixed;
+
+bottom:30px;
+
+right:30px;
+
+width:55px;
+
+height:55px;
+
+border-radius:50%;
+
+background:var(--gold);
+
+color:white;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:22px;
+
+text-decoration:none;
+
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+transition:.3s;
+
+z-index:999;
+
+}
+
+.back-top:hover{
+
+transform:translateY(-6px);
+
+}
+
+/*=====================================
+        FLOATING WA
+======================================*/
+
+.floating-wa{
+
+position:fixed;
+
+bottom:100px;
+
+right:30px;
+
+width:60px;
+
+height:60px;
+
+border-radius:50%;
+
+background:#25D366;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+color:white;
+
+font-size:28px;
+
+text-decoration:none;
+
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+transition:.3s;
+
+z-index:999;
+
+}
+
+.floating-wa:hover{
+
+transform:scale(1.1);
+
+}
+
+@media(max-width:768px){
+
+.teacher-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/*==================================
+        ACHIEVEMENT
+===================================*/
+
+.achievement{
+
+padding:120px 8%;
+
+background:var(--cream);
+
+}
+
+.achievement-grid{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:35px;
+
+margin-top:60px;
+
+}
+
+.achievement-card{
+
+background:white;
+
+padding:30px;
+
+border-radius:25px;
+
+text-align:center;
+
+box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+transition:.35s;
+
+}
+
+.achievement-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.achievement-card .image-placeholder{
+
+height:220px;
+
+margin-bottom:25px;
+
+}
+
+.achievement-card h3{
+
+font-family:'Fraunces',serif;
+
+color:var(--navy);
+
+margin-bottom:10px;
+
+}
+
+/*==================================
+            TIMELINE
+===================================*/
+
+.timeline{
+
+padding:120px 8%;
+
+background:white;
+
+}
+
+.timeline-container{
+
+max-width:850px;
+
+margin:auto;
+
+margin-top:60px;
+
+position:relative;
+
+}
+
+.timeline-container::before{
+
+content:"";
+
+position:absolute;
+
+left:30px;
+
+top:0;
+
+bottom:0;
+
+width:4px;
+
+background:var(--gold);
+
+}
+
+.timeline-item{
+
+display:flex;
+
+gap:30px;
+
+margin-bottom:45px;
+
+}
+
+.timeline-circle{
+
+width:60px;
+
+height:60px;
+
+background:var(--gold);
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+color:white;
+
+font-weight:bold;
+
+font-size:22px;
+
+z-index:2;
+
+}
+
+.timeline-content{
+
+background:#fff;
+
+padding:25px;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+flex:1;
+
+}
+
+.timeline-content h3{
+
+font-family:'Fraunces',serif;
+
+color:var(--navy);
+
+margin-bottom:10px;
+
+}
+
+@media(max-width:768px){
+
+.achievement-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.timeline-item{
+
+flex-direction:column;
+
+}
+
+.timeline-container::before{
+
+display:none;
+
+}
+
+}
+/*=================================
+        PROGRESS BAR
+==================================*/
+
+#progress-bar{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+height:5px;
+
+width:0;
+
+background:linear-gradient(90deg,var(--gold),#f7d98b);
+
+z-index:99999;
+
+transition:.1s;
+
+}
+</style>
+</head>
+<body>
+
+  <header class="top-bar">
+    <svg class="logo-badge" viewBox="0 0 64 64" role="img" aria-label="KB-TK Mary Anthony logo">
+      <circle cx="32" cy="32" r="30" fill="#FFFFFF" stroke="#C9A961" stroke-width="2.5"/>
+      <circle cx="24" cy="25" r="7" fill="#1E2A4A"/>
+      <path d="M12 48c0-9 5.5-15 12-15s12 6 12 15" fill="#1E2A4A"/>
+      <circle cx="41" cy="24" r="7" fill="#7E9182"/>
+      <path d="M29 48c0-9.5 5.7-15.5 12-15.5s12 6 12 15.5" fill="#7E9182"/>
+    </svg>
+    <div class="brand-text">
+      <h1>KB - TK MARY ANTHONY</h1>
+      <p>Educate Future Generation With Positive Attitude</p>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <div class="nav-inner">
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+      <ul>
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">Our School</a></li>
+        <li><a href="#">Academics</a></li>
+        <li><a href="#">Admissions</a></li>
+        <li><a href="#">Events &amp; News</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+  <div class="cloud cloud1"></div>
+  <div class="cloud cloud2"></div>
+  <div class="cloud cloud3"></div>
+  
+  <div class="hero-container">
+  
+  <div class="hero-left">
+  
+  <span class="subtitle">
+  Welcome to
+  </span>
+  
+  <h1>
+  Growing Happy,<br>
+  Confident & Creative<br>
+  Children
+  </h1>
+  
+  <p>
+  KB - TK merupakan tempat belajar yang aman,
+  menyenangkan, dan inspiratif untuk membantu
+  anak berkembang melalui pengalaman belajar
+  yang kreatif, aktif, dan penuh kasih sayang.
+  </p>
+  
+  <div class="hero-button">
+  
+  <a href="registrasi.html" class="btn-primary">
+  Registrasi PPDB
+  </a>
+  
+  <a href="login.html" class="btn-secondary">
+  Login
+  </a>
+  
+  </div>
+  
+  </div>
+  
+  <div class="hero-right">
+  
+  <div class="hero-image">
+  
+  <div class="image-placeholder">
+  
+  <svg width="90" height="90" fill="#C9A961" viewBox="0 0 24 24">
+  <path d="M21 19V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14h18zm-2-2H5l4.5-6 3.5 4 2.5-3L19 17z"/>
+  </svg>
+  
+  <p>School Image</p>
+  
+  </div>
+  
+  </div>
+  
+  </div>
+  
+  </div>
+  
+  </section>
+
+  <!-- ================= WELCOME ================= -->
+
+<section class="welcome">
+
+  <div class="welcome-image">
+  
+  <div class="image-placeholder">
+  
+  <svg width="70" height="70" fill="#C9A961" viewBox="0 0 24 24">
+  <path d="M21 19V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14h18z"/>
+  </svg>
+  
+  <p>School Building</p>
+  
+  </div>
+  
+  </div>
+  
+  <div class="welcome-text">
+  
+  <span>
+  ABOUT US
+  </span>
+  
+  <h2>
+  Welcome to KB - TK
+  </h2>
+  
+  <p>
+  
+  KB - TK hadir sebagai lingkungan belajar yang
+  mendukung perkembangan anak melalui kegiatan
+  bermain sambil belajar. Kami percaya bahwa setiap
+  anak memiliki potensi unik yang harus tumbuh
+  dalam suasana yang hangat, aman, dan penuh kasih.
+  
+  </p>
+  
+  <a href="#" class="learn-more">
+  
+  Learn More →
+  
+  </a>
+  
+  </div>
+  
+  </section>
+<!-- ================= OUR SCHOOL ================= -->
+
+<section class="our-school">
+
+  <div class="section-title">
+  
+  <span>
+  OUR SCHOOL
+  </span>
+  
+  <h2>
+  
+  Building Character Through Joyful Learning
+  
+  </h2>
+  
+  <p>
+  
+  Kami menyediakan lingkungan belajar yang aman,
+  nyaman, kreatif, dan menyenangkan agar setiap
+  anak dapat tumbuh menjadi pribadi yang percaya
+  diri, mandiri, dan berkarakter.
+  
+  </p>
+  
+  </div>
+  
+  <div class="school-grid">
+  
+  <div class="school-card">
+  
+  <div class="icon">
+  
+  🎯
+  
+  </div>
+  
+  <h3>
+  
+  Vision
+  
+  </h3>
+  
+  <p>
+  
+  Menjadi sekolah yang membentuk generasi
+  berkarakter, kreatif, dan berprestasi.
+  
+  </p>
+  
+  </div>
+  
+  <div class="school-card">
+  
+  <div class="icon">
+  
+  📖
+  
+  </div>
+  
+  <h3>
+  
+  Mission
+  
+  </h3>
+  
+  <p>
+  
+  Memberikan pendidikan yang menyenangkan,
+  berbasis karakter, dan sesuai perkembangan anak.
+  
+  </p>
+  
+  </div>
+  
+  <div class="school-card">
+  
+  <div class="icon">
+  
+  ❤️
+  
+  </div>
+  
+  <h3>
+  
+  Values
+  
+  </h3>
+  
+  <p>
+  
+  Love, Respect,
+  Creativity,
+  Responsibility,
+  Confidence.
+  
+  </p>
+  
+  </div>
+  
+  </div>
+  
+  </section>
+
+  <!-- =====================================================
+                    WHY CHOOSE US
+====================================================== -->
+
+<section class="why-us">
+
+  <div class="section-title">
+
+      <span>WHY CHOOSE US</span>
+
+      <h2>Why Parents Trust KB - TK</h2>
+
+      <p>
+          Kami menghadirkan pengalaman belajar yang menyenangkan,
+          aman, dan berpusat pada perkembangan karakter setiap anak.
+      </p>
+
+  </div>
+
+  <div class="why-grid">
+
+      <div class="why-card">
+
+          <div class="why-icon">🎨</div>
+
+          <h3>Creative Learning</h3>
+
+          <p>
+              Pembelajaran berbasis bermain yang membantu anak
+              mengembangkan kreativitas dan rasa ingin tahu.
+          </p>
+
+      </div>
+
+      <div class="why-card">
+
+          <div class="why-icon">👩‍🏫</div>
+
+          <h3>Professional Teachers</h3>
+
+          <p>
+              Guru yang ramah, sabar, dan berpengalaman dalam
+              mendampingi tumbuh kembang anak usia dini.
+          </p>
+
+      </div>
+
+      <div class="why-card">
+
+          <div class="why-icon">💛</div>
+
+          <h3>Character Building</h3>
+
+          <p>
+              Menanamkan nilai disiplin, tanggung jawab,
+              kepedulian, dan rasa percaya diri sejak dini.
+          </p>
+
+      </div>
+
+      <div class="why-card">
+
+          <div class="why-icon">🧩</div>
+
+          <h3>Fun Activities</h3>
+
+          <p>
+              Beragam aktivitas menarik yang membuat proses
+              belajar terasa menyenangkan setiap hari.
+          </p>
+
+      </div>
+
+      <div class="why-card">
+
+          <div class="why-icon">🌳</div>
+
+          <h3>Safe Environment</h3>
+
+          <p>
+              Lingkungan sekolah yang aman, bersih,
+              nyaman, dan ramah anak.
+          </p>
+
+      </div>
+
+      <div class="why-card">
+
+          <div class="why-icon">🤝</div>
+
+          <h3>Parent Partnership</h3>
+
+          <p>
+              Menjalin komunikasi aktif antara sekolah
+              dan orang tua demi perkembangan anak.
+          </p>
+
+      </div>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================================
+                  PROGRAMS
+====================================================== -->
+
+<section class="programs">
+
+  <div class="section-title">
+
+      <span>OUR PROGRAMS</span>
+
+      <h2>Learning Programs</h2>
+
+  </div>
+
+  <div class="program-grid">
+
+      <div class="program-card">
+
+          <div class="program-image">
+
+              <div class="image-placeholder">
+                  Playgroup Photo
+              </div>
+
+          </div>
+
+          <div class="program-content">
+
+              <h3>Playgroup</h3>
+
+              <p>
+
+                  Program belajar sambil bermain untuk membantu
+                  anak mengenal lingkungan, teman, dan aktivitas
+                  belajar secara menyenangkan.
+
+              </p>
+
+          </div>
+
+      </div>
+
+      <div class="program-card">
+
+          <div class="program-image">
+
+              <div class="image-placeholder">
+                  Kindergarten A
+              </div>
+
+          </div>
+
+          <div class="program-content">
+
+              <h3>Kindergarten A</h3>
+
+              <p>
+
+                  Mengembangkan kemampuan bahasa, motorik,
+                  sosial, serta kemandirian melalui
+                  kegiatan kreatif.
+
+              </p>
+
+          </div>
+
+      </div>
+
+      <div class="program-card">
+
+          <div class="program-image">
+
+              <div class="image-placeholder">
+                  Kindergarten B
+              </div>
+
+          </div>
+
+          <div class="program-content">
+
+              <h3>Kindergarten B</h3>
+
+              <p>
+
+                  Persiapan menuju jenjang sekolah dasar
+                  melalui pembelajaran aktif dan
+                  penguatan karakter.
+
+              </p>
+
+          </div>
+
+      </div>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================================
+                  FACILITIES
+====================================================== -->
+
+<section class="facilities">
+
+  <div class="facility-left">
+
+      <div class="image-placeholder">
+
+          School Facilities
+
+      </div>
+
+  </div>
+
+  <div class="facility-right">
+
+      <span>OUR FACILITIES</span>
+
+      <h2>
+
+          A Comfortable Environment
+          for Every Child
+
+      </h2>
+
+      <p>
+
+          Kami menyediakan berbagai fasilitas yang mendukung
+          proses belajar anak agar berlangsung aman,
+          nyaman, dan menyenangkan.
+
+      </p>
+
+      <ul>
+
+          <li>✔ Comfortable Classroom</li>
+
+          <li>✔ Indoor & Outdoor Playground</li>
+
+          <li>✔ Library Corner</li>
+
+          <li>✔ Creative Art Room</li>
+
+          <li>✔ Prayer Room</li>
+
+          <li>✔ Health Corner</li>
+
+      </ul>
+
+      <a href="#" class="btn-primary">
+
+          Explore More
+
+      </a>
+
+  </div>
+
+</section>
+<!-- =====================================================
+                    FAQ
+====================================================== -->
+
+<section class="faq">
+
+  <div class="section-title">
+
+      <span>FAQ</span>
+
+      <h2>Frequently Asked Questions</h2>
+
+  </div>
+
+  <div class="faq-container">
+
+      <div class="faq-item">
+
+          <button class="faq-question">
+
+              Berapa usia minimal untuk mendaftar?
+
+              <span>+</span>
+
+          </button>
+
+          <div class="faq-answer">
+
+              <p>
+                  Program KB menerima anak mulai usia 2–4 tahun,
+                  sedangkan TK menerima anak usia 4–6 tahun.
+              </p>
+
+          </div>
+
+      </div>
+
+      <div class="faq-item">
+
+          <button class="faq-question">
+
+              Apakah tersedia playground?
+
+              <span>+</span>
+
+          </button>
+
+          <div class="faq-answer">
+
+              <p>
+                  Ya, kami memiliki area bermain indoor dan outdoor
+                  yang aman dan nyaman untuk anak.
+              </p>
+
+          </div>
+
+      </div>
+
+      <div class="faq-item">
+
+          <button class="faq-question">
+
+              Bagaimana cara mendaftar?
+
+              <span>+</span>
+
+          </button>
+
+          <div class="faq-answer">
+
+              <p>
+                  Orang tua dapat melakukan registrasi melalui halaman
+                  PPDB atau datang langsung ke sekolah.
+              </p>
+
+          </div>
+
+      </div>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================================
+                  FOOTER
+====================================================== -->
+
+<footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-col">
+
+<h3>KB - TK</h3>
+
+<p>
+
+Membantu anak tumbuh menjadi pribadi yang
+percaya diri, kreatif, dan berkarakter melalui
+lingkungan belajar yang aman dan menyenangkan.
+
+</p>
+
+</div>
+
+<div class="footer-col">
+
+<h4>Quick Links</h4>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+
+<li><a href="#our-school">Our School</a></li>
+
+<li><a href="#news">News</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-col">
+
+<h4>Contact</h4>
+
+<p>
+
+📍 Jakarta Barat
+
+</p>
+
+<p>
+
+☎ (021) 12345678
+
+</p>
+
+<p>
+
+✉ info@kbtk.sch.id
+
+</p>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+© 2026 KB - TK. All Rights Reserved.
+
+</div>
+
+</footer>
+/*==================================================
+                    FAQ
+==================================================*/
+
+.faq{
+
+padding:120px 8%;
+
+background:#fff;
+
+}
+
+.faq-container{
+
+max-width:900px;
+
+margin:auto;
+
+margin-top:50px;
+
+}
+
+.faq-item{
+
+background:white;
+
+border-radius:18px;
+
+margin-bottom:20px;
+
+overflow:hidden;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.faq-question{
+
+width:100%;
+
+padding:24px;
+
+background:white;
+
+border:none;
+
+cursor:pointer;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+font-size:18px;
+
+font-weight:700;
+
+color:var(--navy);
+
+}
+
+.faq-answer{
+
+max-height:0;
+
+overflow:hidden;
+
+transition:.4s;
+
+}
+
+.faq-answer p{
+
+padding:0 24px 24px;
+
+line-height:1.8;
+
+color:var(--muted);
+
+}
+
+.faq-item.active .faq-answer{
+
+max-height:200px;
+
+}
+
+/*==================================================
+                    FOOTER
+==================================================*/
+
+.footer{
+
+background:var(--navy);
+
+color:white;
+
+padding-top:80px;
+
+}
+
+.footer-container{
+
+display:grid;
+
+grid-template-columns:2fr 1fr 1fr;
+
+gap:50px;
+
+width:90%;
+
+max-width:1200px;
+
+margin:auto;
+
+}
+
+.footer h3{
+
+font-family:'Fraunces',serif;
+
+font-size:32px;
+
+margin-bottom:20px;
+
+}
+
+.footer h4{
+
+margin-bottom:20px;
+
+}
+
+.footer p{
+
+line-height:1.8;
+
+opacity:.85;
+
+}
+
+.footer ul{
+
+list-style:none;
+
+padding:0;
+
+}
+
+.footer li{
+
+margin-bottom:14px;
+
+}
+
+.footer a{
+
+color:white;
+
+text-decoration:none;
+
+opacity:.9;
+
+transition:.3s;
+
+}
+
+.footer a:hover{
+
+color:var(--gold);
+
+padding-left:5px;
+
+}
+
+.footer-bottom{
+
+margin-top:60px;
+
+padding:20px;
+
+text-align:center;
+
+border-top:1px solid rgba(255,255,255,.1);
+
+opacity:.7;
+
+}
+
+/*================ RESPONSIVE ================*/
+
+@media(max-width:768px){
+
+.footer-container{
+
+grid-template-columns:1fr;
+
+text-align:center;
+
+}
+
+}
+<!-- =====================================================
+                    SCHOOL GALLERY
+====================================================== -->
+
+<section class="gallery">
+
+  <div class="section-title">
+
+      <span>SCHOOL GALLERY</span>
+
+      <h2>Moments at KB - TK</h2>
+
+      <p>
+          Dokumentasi kegiatan belajar, bermain,
+          dan berbagai aktivitas menyenangkan di sekolah.
+      </p>
+
+  </div>
+
+  <div class="gallery-grid">
+
+      <div class="gallery-item">
+          <div class="image-placeholder">
+              Activity 1
+          </div>
+      </div>
+
+      <div class="gallery-item">
+          <div class="image-placeholder">
+              Activity 2
+          </div>
+      </div>
+
+      <div class="gallery-item">
+          <div class="image-placeholder">
+              Activity 3
+          </div>
+      </div>
+
+      <div class="gallery-item">
+          <div class="image-placeholder">
+              Activity 4
+          </div>
+      </div>
+
+      <div class="gallery-item">
+          <div class="image-placeholder">
+              Activity 5
+          </div>
+      </div>
+
+      <div class="gallery-item">
+          <div class="image-placeholder">
+              Activity 6
+          </div>
+      </div>
+
+  </div>
+
+</section>
+<!--=================================
+        OUR TEACHERS
+==================================-->
+
+<section class="teachers" id="teachers">
+
+    <div class="section-title">
+
+        <span>OUR TEACHERS</span>
+
+        <h2>Meet Our Lovely Teachers</h2>
+
+        <p>
+            Guru-guru kami memiliki pengalaman dan dedikasi
+            dalam mendampingi tumbuh kembang anak.
+        </p>
+
+    </div>
+
+    <div class="teacher-grid">
+
+        <div class="teacher-card">
+
+            <div class="teacher-image">
+                <div class="image-placeholder">
+                    Teacher Photo
+                </div>
+            </div>
+
+            <h3>Nama Guru</h3>
+
+            <p>Principal</p>
+
+        </div>
+
+        <div class="teacher-card">
+
+            <div class="teacher-image">
+                <div class="image-placeholder">
+                    Teacher Photo
+                </div>
+            </div>
+
+            <h3>Nama Guru</h3>
+
+            <p>Kindergarten Teacher</p>
+
+        </div>
+
+        <div class="teacher-card">
+
+            <div class="teacher-image">
+                <div class="image-placeholder">
+                    Teacher Photo
+                </div>
+            </div>
+
+            <h3>Nama Guru</h3>
+
+            <p>Playgroup Teacher</p>
+
+        </div>
+
+    </div>
+
+</section>
+<!--=====================================
+            ACHIEVEMENTS
+======================================-->
+
+<section class="achievement">
+
+    <div class="section-title">
+
+        <span>OUR ACHIEVEMENTS</span>
+
+        <h2>Growing Through Excellence</h2>
+
+        <p>
+            Berbagai pencapaian yang telah diraih
+            bersama siswa dan tenaga pendidik.
+        </p>
+
+    </div>
+
+    <div class="achievement-grid">
+
+        <div class="achievement-card">
+
+            <div class="image-placeholder">
+
+                Trophy Photo
+
+            </div>
+
+            <h3>Juara Lomba Mewarnai</h3>
+
+            <p>Tingkat Kota</p>
+
+        </div>
+
+        <div class="achievement-card">
+
+            <div class="image-placeholder">
+
+                Trophy Photo
+
+            </div>
+
+            <h3>Best School Program</h3>
+
+            <p>2025</p>
+
+        </div>
+
+        <div class="achievement-card">
+
+            <div class="image-placeholder">
+
+                Trophy Photo
+
+            </div>
+
+            <h3>Creative Kids Festival</h3>
+
+            <p>National Event</p>
+
+        </div>
+
+    </div>
+
+</section>
+<!--=====================================
+            TIMELINE
+======================================-->
+
+<section class="timeline">
+
+    <div class="section-title">
+    
+    <span>LEARNING JOURNEY</span>
+    
+    <h2>A Day at KB - TK</h2>
+    
+    </div>
+    
+    <div class="timeline-container">
+    
+    <div class="timeline-item">
+    
+    <div class="timeline-circle">
+    
+    1
+    
+    </div>
+    
+    <div class="timeline-content">
+    
+    <h3>Morning Welcome</h3>
+    
+    <p>
+    
+    Anak disambut guru dan melakukan morning greeting.
+    
+    </p>
+    
+    </div>
+    
+    </div>
+    
+    <div class="timeline-item">
+    
+    <div class="timeline-circle">
+    
+    2
+    
+    </div>
+    
+    <div class="timeline-content">
+    
+    <h3>Learning Activity</h3>
+    
+    <p>
+    
+    Belajar sambil bermain dengan metode aktif.
+    
+    </p>
+    
+    </div>
+    
+    </div>
+    
+    <div class="timeline-item">
+    
+    <div class="timeline-circle">
+    
+    3
+    
+    </div>
+    
+    <div class="timeline-content">
+    
+    <h3>Creative Time</h3>
+    
+    <p>
+    
+    Menggambar, mewarnai, musik dan seni.
+    
+    </p>
+    
+    </div>
+    
+    </div>
+    
+    <div class="timeline-item">
+    
+    <div class="timeline-circle">
+    
+    4
+    
+    </div>
+    
+    <div class="timeline-content">
+    
+    <h3>Home Time</h3>
+    
+    <p>
+    
+    Refleksi dan pulang bersama orang tua.
+    
+    </p>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </section>
+  <section class="news-section" id="news">
+    <p class="eyebrow">Stay in the loop</p>
+    <h2>Our News</h2>
+
+    <div class="news-tabs">
+      <span class="tab">All Posts</span>
+      <button class="search-toggle" aria-label="Search posts">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E2A4A" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="news-grid">
+      <article class="news-card">
+        <div class="thumb" aria-hidden="true"></div>
+        <div class="body">
+          <span class="tag">School Event</span><span class="date">May 12, 2026</span>
+          <h3>Our Annual Charity Bazaar Was a Joyful Success</h3>
+          <p>Families and little ones gathered for a morning of games, homemade snacks, and giving back to the community.</p>
+          <a href="#" class="read-more">Read more</a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="thumb" aria-hidden="true"></div>
+        <div class="body">
+          <span class="tag">Academics</span><span class="date">May 2, 2026</span>
+          <h3>Welcoming a New Semester of Curious Minds</h3>
+          <p>This term's themes include nature exploration, early literacy, and hands-on number play.</p>
+          <a href="#" class="read-more">Read more</a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="thumb" aria-hidden="true"></div>
+        <div class="body">
+          <span class="tag">Admissions</span><span class="date">Apr 20, 2026</span>
+          <h3>Open House Days for the 2026/2027 Intake</h3>
+          <p>Prospective parents are invited to tour our classrooms and meet our teaching team.</p>
+          <a href="#" class="read-more">Read more</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <footer>
+    <div class="foot-grid">
+      <div>
+        <h4>KB - TK Mary Anthony</h4>
+        <p>Jl. Contoh No. 1<br>Cibinong, West Java<br>Indonesia</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="#">info@tkmaryanthony.sch.id</a><br>(021) 000-0000</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="#">Admissions</a><br><a href="#">Academics</a><br><a href="#">Events &amp; News</a></p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 KB - TK Mary Anthony. All rights reserved.</p>
+  </footer>
+
+<script>
+  const toggle = document.querySelector('.nav-toggle');
+  const menu = document.querySelector('.main-nav ul');
+  toggle.addEventListener('click', () => {
+    const isOpen = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+</script>
+<script>
+  /* ==========================================
+          MOBILE NAVBAR
+  ========================================== */
+
+  toggle.addEventListener('click', () => {
+  
+      menu.classList.toggle('open');
+  
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+  
+      toggle.setAttribute('aria-expanded', !expanded);
+  
+  });
+  
+  
+  /* ==========================================
+          ACTIVE NAVBAR
+  ========================================== */
+  
+  const sections = document.querySelectorAll("section");
+  
+  const navLinks = document.querySelectorAll(".main-nav a");
+  
+  window.addEventListener("scroll", () => {
+  
+      let current = "";
+  
+      sections.forEach(section => {
+  
+          const sectionTop = section.offsetTop - 120;
+  
+          if(pageYOffset >= sectionTop){
+  
+              current = section.getAttribute("id");
+  
+          }
+  
+      });
+  
+      navLinks.forEach(link=>{
+  
+          link.classList.remove("active");
+  
+          if(link.getAttribute("href")=="#"+current){
+  
+              link.classList.add("active");
+  
+          }
+  
+      });
+  
+  });
+  
+  
+  /* ==========================================
+          SCROLL REVEAL
+  ========================================== */
+  
+  const reveals = document.querySelectorAll(
+  
+  '.school-card,.why-card,.program-card,.gallery-item,.stat-card,.testimonial-card,.facility-left,.facility-right,.welcome-image,.welcome-text'
+  
+  );
+  
+  function reveal(){
+  
+      reveals.forEach(item=>{
+  
+          const top=item.getBoundingClientRect().top;
+  
+          const windowHeight=window.innerHeight;
+  
+          if(top<windowHeight-120){
+  
+              item.classList.add("show");
+  
+          }
+  
+      });
+  
+  }
+  
+  window.addEventListener("scroll",reveal);
+  
+  reveal();
+  
+  
+  /* ==========================================
+          COUNTER
+  ========================================== */
+  
+  const counters=document.querySelectorAll(".counter");
+  
+  const speed=150;
+  
+  const startCounter=()=>{
+  
+  counters.forEach(counter=>{
+  
+  const update=()=>{
+  
+  const target=+counter.dataset.target;
+  
+  const count=+counter.innerText;
+  
+  const increment=Math.ceil(target/speed);
+  
+  if(count<target){
+  
+  counter.innerText=count+increment;
+  
+  setTimeout(update,15);
+  
+  }else{
+  
+  counter.innerText=target+"+";
+  
+  }
+  
+  }
+  
+  update();
+  
+  });
+  
+  }
+  
+  let counterStarted=false;
+  
+  window.addEventListener("scroll",()=>{
+  
+  const stat=document.querySelector(".statistics");
+  
+  if(!stat)return;
+  
+  const top=stat.getBoundingClientRect().top;
+  
+  if(top<window.innerHeight && !counterStarted){
+  
+  counterStarted=true;
+  
+  startCounter();
+  
+  }
+  
+  });
+  
+  
+  /* ==========================================
+          HERO FLOAT
+  ========================================== */
+  
+  const hero=document.querySelector(".hero");
+  
+  hero.addEventListener("mousemove",(e)=>{
+  
+  const x=(window.innerWidth/2-e.pageX)/45;
+  
+  const y=(window.innerHeight/2-e.pageY)/45;
+  
+  document.querySelector(".hero-image").style.transform=
+  
+  `translate(${x}px,${y}px)`;
+  
+  });
+  
+  
+  /* ==========================================
+          GALLERY HOVER
+  ========================================== */
+  
+  document.querySelectorAll(".gallery-item").forEach(item=>{
+  
+  item.addEventListener("mouseenter",()=>{
+  
+  item.style.transform="translateY(-10px) scale(1.03)";
+  
+  });
+  
+  item.addEventListener("mouseleave",()=>{
+  
+  item.style.transform="translateY(0) scale(1)";
+  
+  });
+  
+  });
+  
+  
+  /* ==========================================
+          BUTTON RIPPLE
+  ========================================== */
+  
+  document.querySelectorAll(".btn-primary").forEach(btn=>{
+  
+  btn.addEventListener("click",function(e){
+  
+  const circle=document.createElement("span");
+  
+  const d=Math.max(btn.clientWidth,btn.clientHeight);
+  
+  circle.style.width=d+"px";
+  
+  circle.style.height=d+"px";
+  
+  circle.style.left=e.offsetX-d/2+"px";
+  
+  circle.style.top=e.offsetY-d/2+"px";
+  
+  circle.classList.add("ripple");
+  
+  btn.appendChild(circle);
+  
+  setTimeout(()=>circle.remove(),600);
+  
+  });
+  
+  });
+  /* ==========================================
+        FAQ ACCORDION
+========================================== */
+
+document.querySelectorAll(".faq-question").forEach(button=>{
+
+button.addEventListener("click",()=>{
+
+    const item=button.parentElement;
+
+    item.classList.toggle("active");
+
+});
+
+});
+/*=============================
+        BACK TO TOP
+=============================*/
+
+const backTop=document.querySelector(".back-top");
+
+window.addEventListener("scroll",()=>{
+
+if(window.scrollY>400){
+
+backTop.style.opacity="1";
+
+backTop.style.pointerEvents="auto";
+
+}else{
+
+backTop.style.opacity="0";
+
+backTop.style.pointerEvents="none";
+
+}
+
+});
+/*=============================
+      SCROLL PROGRESS BAR
+=============================*/
+
+const progress=document.createElement("div");
+
+progress.id="progress-bar";
+
+document.body.appendChild(progress);
+
+window.addEventListener("scroll",()=>{
+
+const total=document.documentElement.scrollHeight-window.innerHeight;
+
+const percent=(window.scrollY/total)*100;
+
+progress.style.width=percent+"%";
+
+});
+  </script>
+  <a href="#" class="back-top">
+
+    ↑
+    
+    </a>
+    
+    <a href="https://wa.me/6281234567890" class="floating-wa">
+    
+    💬
+    
+    </a>
+</body>
+</html>
